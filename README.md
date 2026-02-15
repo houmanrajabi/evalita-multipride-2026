@@ -83,15 +83,6 @@ The English ceiling won't break with more features or bigger models. It requires
 
 ## Citation
 
-```bibtex
-@inproceedings{ghavidelrajabi2026multipride,
-  title={Ghavidel-Rajabi at MultiPRIDE 2026: Identity, Toxicity, or Complexity? A Language-Specific Feature Selection Approach to Reclamatory Intent Detection},
-  author={Rajabi, Houman and Ghavidel, Fatemeh and Ghahremani, Kourosh},
-  booktitle={Proceedings of the Ninth Evaluation Campaign of Natural Language Processing and Speech Tools for Italian (EVALITA 2026)},
-  year={2026},
-  publisher={CEUR-WS.org},
-  address={Bari, Italy}
-}
-```
+Citation details will be available after the camera-ready publication in the EVALITA 2026 proceedings.
 
 License: CC BY 4.0 · Contact: rajabi_houman@yahoo.com
